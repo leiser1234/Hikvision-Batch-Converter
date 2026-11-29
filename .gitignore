@@ -1,0 +1,32 @@
+# Local proprietary SDK and external binaries
+/sdk/
+/tools/
+*.dll
+*.exe
+*.lib
+*.ax
+# Private footage, logs and state
+*.mp4
+*.dav
+*.264
+*.h264
+*.avi
+*.mov
+*.mkv
+*.log
+*.jsonl
+*.sqlite*
+*.db
+*.csv
+*results.json
+session.json
+state.json
+conversion_log*.txt
+*.dmp
+# Build products
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.zip

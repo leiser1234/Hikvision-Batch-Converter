@@ -1,0 +1,2 @@
+psutil
+pyinstaller>=6.11,<7
